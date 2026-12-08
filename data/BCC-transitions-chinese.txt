@@ -1,0 +1,97 @@
+BCC 转场中英文对照表
+（预设名可直接在 PR 效果面板 - 预设 中搜索）
+
+一、新版 BCC+ 转场（28 个）
+中文预设名                    匹配名                                PR 内显示名
+BCC-大气辉光溶解               AE.BCC_ATMOSPHERICGLOWDISSOLVE     
+BCC-模糊溶解                 AE.BCC_BLURDISSOLVE                
+BCC-镜头抖动溶解               AE.BCC_CAMERASHAKEDISSOLVE         
+BCC-通道模糊溶解               AE.BCC_CHANNELBLURDISSOLVE         
+BCC-冲击缩放溶解               AE.BCC_CRASHZOOMDISSOLVE           
+BCC-交叉缩放溶解               AE.BCC_CROSSZOOMDISSOLVE           
+BCC-方向模糊溶解               AE.BCC_DIRECTIONALBLURDISSOLVE     
+BCC-溶解                   AE.BCC_DISSOLVE                    
+BCC-胶片辉光溶解               AE.BCC_FILMGLOWDISSOLVE            
+BCC-胶片滚动                 AE.BCC_FILMROLL                    
+BCC-抖动切换                 AE.BCC_FLUTTERCUT                  
+BCC-漏光溶解                 AE.BCC_LIGHTLEAKSDISSOLVE          
+BCC-线性擦除                 AE.BCC_LINEARWIPE                  
+BCC-马赛克溶解                AE.BCC_MOSAICDISSOLVE              
+BCC-多星溶解                 AE.BCC_MULTISTARDISSOLVE           
+BCC-光学溶解                 AE.BCC_OPTICALDISSOLVE             
+BCC-光球溶解                 AE.BCC_ORBSDISSOLVE                
+BCC-棱镜溶解                 AE.BCC_PRISMDISSOLVE               
+BCC-移焦溶解                 AE.BCC_RACKFOCUSDISSOLVE           
+BCC-径向擦除                 AE.BCC_RADIALWIPE                  
+BCC-光束溶解                 AE.BCC_RAYSDISSOLVE                
+BCC-矩形擦除                 AE.BCC_RECTANGULARWIPE             
+BCC-烟雾溶解                 AE.BCC_SMOKEANDFOGDISSOLVE         
+BCC-烟雾擦除                 AE.BCC_SMOKEWIPE                   
+BCC-旋转模糊溶解               AE.BCC_SPINBLURDISSOLVE            
+BCC-纹理擦除                 AE.BCC_TEXTUREWIPE                 
+BCC-视频故障溶解               AE.BCC_VIDEOGLITCHDISSOLVE         
+BCC-暗角擦除                 AE.BCC_VIGNETTEWIPE                
+
+二、旧版 Obsolete 转场（61 个）
+中文预设名                    匹配名                                PR 内显示名
+BCC-光学溶解                 AE.BCC_OPTICALDISSOLVE             BCC+Optical Dissolve
+BCC-棱镜溶解                 AE.BCC_PRISMDISSOLVE               BCC+Prism Dissolve
+BCC-移焦溶解                 AE.BCC_RACKFOCUSDISSOLVE           BCC+Rack Focus Dissolve
+BCC-径向擦除                 AE.BCC_RADIALWIPE                  BCC+Radial Wipe
+BCC-光束溶解                 AE.BCC_RAYSDISSOLVE                BCC+Rays Dissolve
+BCC-矩形擦除                 AE.BCC_RECTANGULARWIPE             BCC+Rectangular Wipe
+BCC-烟雾溶解                 AE.BCC_SMOKEANDFOGDISSOLVE         BCC+Smoke and Fog Dissolve
+BCC-烟雾擦除                 AE.BCC_SMOKEWIPE                   BCC+Smoke Wipe
+BCC-旋转模糊溶解               AE.BCC_SPINBLURDISSOLVE            BCC+Spin Blur Dissolve
+BCC-纹理擦除                 AE.BCC_TEXTUREWIPE                 BCC+Texture Wipe
+BCC-视频故障溶解               AE.BCC_VIDEOGLITCHDISSOLVE         BCC+Video Glitch Dissolve
+BCC-暗角擦除                 AE.BCC_VIGNETTEWIPE                BCC+Vignette Wipe
+BCC-斑点擦除（旧）              AE.BCC Blobs WipePrTr              BCC Blobs Wipe
+BCC-模糊溶解（旧）              AE.BCC Blur DissolvePrTr           BCC Blur Dissolve
+BCC-燃烧胶片（旧）              AE.BCC Burnt FilmPrTr              BCC Burnt Film
+BCC-着色辉光溶解（旧）            AE.BCC Colorize Glow DissolvePrTr  BCC Colorize Glow Dissolve
+BCC-合成溶解（旧）              AE.BCC Composite DissolvePrTr      BCC Composite Dissolve
+BCC-冲击缩放溶解（旧）            AE.BCC Crash Zoom DissolvePrTr     BCC Crash Zoom Dissolve
+BCC-交叉擦除（旧）              AE.BCC Criss-Cross WipePrTr        BCC Criss-Cross Wipe
+BCC-故障交叉（旧）              AE.BCC Cross GlitchPrTr            BCC Cross Glitch
+BCC-交叉融化（旧）              AE.BCC Cross MeltPrTr              BCC Cross Melt
+BCC-交叉缩放（旧）              AE.BCC Cross ZoomPrTr              BCC Cross Zoom
+BCC-卷曲溶解（旧）              AE.BCC Curl DissolvePrTr           BCC Curl Dissolve
+BCC-损坏电视溶解（旧）            AE.BCC Damaged TV DissolvePrTr     BCC Damaged TV Dissolve
+BCC-快速胶片辉光溶解（旧）          AE.BCC Fast Film Glow DissolvePrTr BCC Fast Film Glow Dissolve
+BCC-胶片辉光溶解（旧）            AE.BCC Film Glow DissolvePrTr      BCC Film Glow Dissolve
+BCC-网格擦除（旧）              AE.BCC Grid WipePrTr               BCC Grid Wipe
+BCC-万花筒溶解（旧）             AE.BCC Kaleida DissolvePrTr        BCC Kaleida Dissolve
+BCC-镜头模糊溶解（旧）            AE.BCC Lens Blur DissolvePrTr      BCC Lens Blur Dissolve
+BCC-镜头畸变擦除（旧）            AE.BCC Lens Distortion WipePrTr    BCC Lens Distortion Wipe
+BCC-镜头光晕溶解（旧）            AE.BCC Lens Flare DissolvePrTr     BCC Lens Flare Dissolve
+BCC-圆形镜头光晕（旧）            AE.BCC Lens Flare RoundPrTr        BCC Lens Flare Round
+BCC-星芒镜头光晕（旧）            AE.BCC Lens Flare SpikedPrTr       BCC Lens Flare Spiked
+BCC-镜头闪光（旧）              AE.BCC Lens FlashPrTr              BCC Lens Flash
+BCC-镜头转场（旧）              AE.BCC LensTransitionPrTr          BCC LensTransition
+BCC-光效擦除（旧）              AE.BCC Light WipePrTr              BCC Light Wipe
+BCC-线性擦除（旧）              AE.BCC Linear WipePrTr             BCC Linear Wipe
+BCC-多向拉伸擦除（旧）            AE.BCC Multi Stretch WipePrTr      BCC Multi Stretch Wipe
+BCC-多条纹擦除（旧）             AE.BCC Multi Stripe WipePrTr       BCC Multi Stripe Wipe
+BCC-粒子溶解（旧）              AE.BCC PI DissolvePrTr             BCC PI Dissolve
+BCC-棱镜溶解（旧）              AE.BCC Prism DissolvePrTr          BCC Prism Dissolve
+BCC-径向擦除（旧）              AE.BCC Radial WipePrTr             BCC Radial Wipe
+BCC-光束溶解（旧）              AE.BCC Rays DissolvePrTr           BCC Rays Dissolve
+BCC-矩形擦除（旧）              AE.BCC Rectangular WipePrTr        BCC Rectangular Wipe
+BCC-RGB模糊溶解（旧）           AE.BCC RGB Blur DissolvePrTr       BCC RGB Blur Dissolve
+BCC-RGB置换溶解（旧）           AE.BCC RGB Dspl DissolvePrTr       BCC RGB Dspl Dissolve
+BCC-丝带擦除（旧）              AE.BCC Ribbon WipePrTr             BCC Ribbon Wipe
+BCC-圆环擦除（旧）              AE.BCC Rings WipePrTr              BCC Rings Wipe
+BCC-波纹溶解（旧）              AE.BCC Ripple DissolvePrTr         BCC Ripple Dissolve
+BCC-旋转模糊溶解（旧）            AE.BCC Spin Blur DissolvePrTr      BCC Spin Blur Dissolve
+BCC-快速摇摄（旧）              AE.BCC Swish PanPrTr               BCC Swish Pan
+BCC-纹理擦除（旧）              AE.BCC Textured WipePrTr           BCC Textured Wipe
+BCC-瓦片擦除（旧）              AE.BCC Tile WipePrTr               BCC Tile Wipe
+BCC-三色调溶解（旧）             AE.BCC Tritone DissolvePrTr        BCC Tritone Dissolve
+BCC-扭旋（旧）                AE.BCC TwisterPrTr                 BCC Twister
+BCC-矢量模糊溶解（旧）            AE.BCC Vector Blur DissolvePrTr    BCC Vector Blur Dissolve
+BCC-水波溶解（旧）              AE.BCC Water Waves DissolvePrTr    BCC Water Waves Dissolve
+BCC-棋盘擦除（旧）              AE.BCCChecker WipePrTr             BCC Checker Wipe
+BCC-画面抖动（旧）              AE.BCCFlutterPrTr                  BCC Flutter
+BCC-漏光溶解（旧）              AE.BCCLightLeakDslvPrTr            BCC Light Leak Dissolve
+BCC-暗角擦除（旧）              AE.BCCVignette WipePrTr            BCC Vignette Wipe
