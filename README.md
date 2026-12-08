@@ -21,10 +21,13 @@
 | `data/bccplus-28.json` | 新版 BCC+ 转场映射（28 个） |
 | `data/obsolete-61.json` | 旧版 Obsolete 转场映射（61 个，中文名带「（旧）」后缀） |
 | `data/BCC-transitions-chinese.txt` | 中英文对照表（由脚本生成） |
-| `dist/bccplus-28.prfpset` | 新版成品，可直接导入 |
-| `dist/obsolete-61.prfpset` | 旧版成品，可直接导入 |
+| `dist/bcc-cn-transitions-77.prfpset` | **成品**：77 个已验证的中文转场预设，导入即用 |
 
 ## 使用步骤
+
+**新设备最快恢复（推荐）**：PR 打开效果面板 →「预设」bin（可能在「预设」根下，默认折叠）→ 右键 → 导入预设 → 选择 `dist/bcc-cn-transitions-77.prfpset` → 77 个中文转场一次性恢复，无需手动命名。
+
+**从零自行生成**（可选）：
 
 1. **准备模板**：在 PR 里把一个 BCC 转场拖到时间线（推荐 `BCC+Blur Dissolve`），保存为预设，命名 `BCC-模糊溶解`。
    - 模板必须带参数。空参数的预设拖到剪辑上无效。
@@ -38,8 +41,7 @@
    ```
 
    旧版同理，换成 `data\obsolete-61.json`。
-3. **导入**：PR 打开效果面板 →「预设」bin（可能在「预设」根下，默认折叠）→ 右键 → 导入预设 → 选择 `dist` 下文件。
-4. 在效果面板搜索 `BCC-` 即可看到全部中文预设。
+3. **导入**：同上面的「导入预设」路径。
 
 ## 已知要点
 
